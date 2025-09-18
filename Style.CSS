@@ -1,0 +1,30 @@
+.caixa{
+    width: 280px;
+    padding: 20px;
+    padding-top: 0px;
+    background-color: #f7f9fc;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #0f4aa3;
+    margin-left: 450px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGQxnUPAGiRlyFc1HxLgiOxq3qdjNaYIqfhQ&s);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+#Coração{
+    background-color: red; 
+    border-radius: 10px;
+    border-color: red;
+}
+#Comentar{
+    background-color: #1f6adb;
+    border-radius: 10px;
+    border-color: #1f6adb;
+}
+h3{
+    color: #1f6adb;
+}
+#p1{
+    color:#232529;
+}
